@@ -69,19 +69,12 @@ Cout = (A & B) | (B & Cin) | (Cin & A)
 | `Sout_rca` | output | 4 | Sum |
 | `Cout_rca` | output | 1 | Carry-out |
 
-## Running the Simulation
 
-All designs were simulated on [EDA Playground](https://www.edaplayground.com/). To reproduce:
-
-1. Open EDA Playground and set the language to **SystemVerilog/Verilog**.
-2. Choose a simulator (e.g. **Icarus Verilog** or **Aldec Riviera-PRO**).
-3. Paste your testbench in the left pane and the design in the right pane.
-4. Tick **Open EPWave after run** to view waveforms, then click **Run**.
 
 ## Concepts Demonstrated
 
 - Behavioral modeling with `always @(*)` and `case` (mux, decoder)
-- Structural modeling with module instantiation (ripple-carry adder)
+- Structural modeling as well as gate level modelling with module instantiation (ripple-carry adder)
 - Gate-level primitives (`xor`, `and`, `or`) in the full adder
 
 ## Tools
