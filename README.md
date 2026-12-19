@@ -13,7 +13,6 @@ A small collection of fundamental combinational logic blocks written in Verilog 
 | `mux4to1.v` | 4:1 multiplexer, behavioral (`always @(*)` + `case`) |
 | `decoder3to8.v` | 3:8 decoder, behavioral (`always @(*)` + `case`) |
 | `rippleCarryAdder_4bit.v` | 4-bit ripple-carry adder, structural (chains four `FA` modules) |
-| `mux4to1_tb.v` | Self-checking exhaustive testbench for the mux |
 
 ## Design Overview
 
@@ -76,19 +75,14 @@ All designs were simulated on [EDA Playground](https://www.edaplayground.com/). 
 
 1. Open EDA Playground and set the language to **SystemVerilog/Verilog**.
 2. Choose a simulator (e.g. **Icarus Verilog** or **Aldec Riviera-PRO**).
-3. Paste the testbench in the left pane and the design in the right pane.
+3. Paste your testbench in the left pane and the design in the right pane.
 4. Tick **Open EPWave after run** to view waveforms, then click **Run**.
-
-The testbench dumps a VCD file with `$dumpfile` / `$dumpvars`, which is what EPWave uses to show the waveforms.
-
-The mux testbench exhaustively tests all 64 input combinations (2 select bits + 4 data inputs) against a reference model and prints `PASS`/`FAIL` for each, followed by a summary.
 
 ## Concepts Demonstrated
 
 - Behavioral modeling with `always @(*)` and `case` (mux, decoder)
 - Structural modeling with module instantiation (ripple-carry adder)
 - Gate-level primitives (`xor`, `and`, `or`) in the full adder
-- Self-checking testbenches with a reference model
 
 ## Tools
 
